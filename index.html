@@ -1,0 +1,173 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Narodna · The Folk Music of Yugoslavia, 1945–1991</title>
+  <meta name="description" content="An editorial guide to the folk music of socialist Yugoslavia: regional styles across Serbia, Croatia, Bosnia, Macedonia, Slovenia and Montenegro, and the artists who defined them before the 1991 split." />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;0,9..144,800;1,9..144,400&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./styles.css" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23F4ECD8'/%3E%3Cpath d='M8 22 L16 6 L24 22 Z' fill='%23C8312B'/%3E%3Ccircle cx='16' cy='17' r='3' fill='%23F4ECD8'/%3E%3C/svg%3E" />
+</head>
+<body>
+
+  <!-- Decorative woven-pattern band, pure SVG, no external assets -->
+  <svg class="weave" aria-hidden="true" viewBox="0 0 1200 24" preserveAspectRatio="none">
+    <defs>
+      <pattern id="weavePat" width="40" height="24" patternUnits="userSpaceOnUse">
+        <path d="M0 12 L10 4 L20 12 L30 4 L40 12" fill="none" stroke="currentColor" stroke-width="1.4"/>
+        <path d="M0 12 L10 20 L20 12 L30 20 L40 12" fill="none" stroke="currentColor" stroke-width="1.4"/>
+      </pattern>
+    </defs>
+    <rect width="1200" height="24" fill="url(#weavePat)"/>
+  </svg>
+
+  <header class="masthead">
+    <div class="masthead-inner">
+      <div class="issue">
+        <span class="issue-num">No. 01</span>
+        <span class="issue-date">SFRJ · 1945–1991</span>
+      </div>
+      <nav class="topnav" aria-label="Sections">
+        <a href="#essay">Essay</a>
+        <a href="#regions">Regions</a>
+        <a href="#artists">Artists</a>
+        <a href="#timeline">Timeline</a>
+      </nav>
+    </div>
+
+    <div class="hero">
+      <p class="kicker">A field guide to the folk music of Yugoslavia</p>
+      <h1 class="wordmark">
+        <span class="w-na">Na</span><span class="w-rod">rod</span><span class="w-na2">na</span>
+      </h1>
+      <p class="deck">
+        Six republics, one shared radio dial. Between 1945 and 1991 the Socialist
+        Federal Republic of Yugoslavia ran the most ambitious folk-music
+        ecosystem in postwar Europe — state radios in every capital, two giant
+        labels (PGP-RTB, Jugoton), a circuit of festivals, and a generation of
+        singers who became household names from Triglav to Vardar. This is who
+        they were, and where they came from.
+      </p>
+      <div class="hero-meta">
+        <span>16 artists</span><span class="dot"></span>
+        <span>6 republics</span><span class="dot"></span>
+        <span>46 years</span>
+      </div>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- ESSAY -->
+    <section id="essay" class="essay">
+      <div class="essay-grid">
+        <aside class="essay-meta">
+          <p class="label">Opening</p>
+          <p class="essay-num">I.</p>
+        </aside>
+        <div class="essay-body">
+          <h2>One country, six folk traditions</h2>
+          <p class="lede">
+            <span class="dropcap">Y</span>ugoslavia was never musically uniform,
+            and didn’t pretend to be. Belgrade kept its kafanas; Sarajevo kept
+            its sevdah; Ljubljana kept its polkas; Skopje kept its 7/8s. What
+            changed after 1945 was infrastructure: each republic got a state
+            radio, each radio built a folk orchestra, and a national network
+            of festivals — Ilidža, Opatija, Vašarijada — turned regional
+            singers into federal stars.
+          </p>
+          <p>
+            By the 1960s the canon was set. Predrag Cune Gojković was the
+            voice of starogradska. Himzo Polovina was the voice of sevdah.
+            Slavko Avsenik’s polka <em>Na Golici</em> was already on its way
+            to becoming, by some counts, the most-recorded instrumental in
+            the world. Aleksandar Sarievski had codified Macedonian song.
+            Tereza Kesovija was singing in Paris and coming home a star.
+          </p>
+          <p>
+            The split in 1991–92 fractured the market — not the music. The
+            songs below predate it, and most of them are still sung at every
+            wedding from Maribor to Bitola.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- REGIONS -->
+    <section id="regions" class="regions">
+      <div class="section-head">
+        <p class="label">II. · The Map</p>
+        <h2>Six republics, six sounds</h2>
+        <p class="section-deck">Click a republic. Each one ran its own radio orchestra, its own festivals, its own canon.</p>
+      </div>
+
+      <div class="region-tabs" role="tablist" aria-label="Regions"></div>
+
+      <div class="region-stage" id="regionStage" aria-live="polite"></div>
+    </section>
+
+    <!-- ARTISTS -->
+    <section id="artists" class="artists">
+      <div class="section-head">
+        <p class="label">III. · The Roster</p>
+        <h2>Sixteen voices before the split</h2>
+        <p class="section-deck">Filtered by republic. All active before 1991. Use the chips to narrow.</p>
+      </div>
+
+      <div class="chip-row" id="chipRow" role="tablist" aria-label="Filter artists"></div>
+
+      <div class="artist-grid" id="artistGrid"></div>
+    </section>
+
+    <!-- TIMELINE -->
+    <section id="timeline" class="timeline">
+      <div class="section-head">
+        <p class="label">IV. · Chronology</p>
+        <h2>Nine moments that built the canon</h2>
+      </div>
+      <ol class="tl" id="timelineList"></ol>
+    </section>
+
+    <!-- INSTRUMENTS -->
+    <section class="instruments">
+      <div class="section-head">
+        <p class="label">V. · The Instruments</p>
+        <h2>What you’re hearing</h2>
+      </div>
+      <div class="inst-grid">
+        <article class="inst"><h3>Gusle</h3><p>One-string bowed lute, played vertically between the knees. The voice of decasyllabic epic verse from Montenegro to the Dinaric range.</p></article>
+        <article class="inst"><h3>Saz / šargija</h3><p>Long-necked Ottoman lute. The original accompaniment for sevdalinka, before radio orchestras took over in the 1950s.</p></article>
+        <article class="inst"><h3>Tamburica</h3><p>Family of plucked strings central to Slavonian and Vojvodinian music. First sextet credited to Pajo Kolarić, Osijek, 1847.</p></article>
+        <article class="inst"><h3>Frula</h3><p>End-blown wooden flute of the Serbian shepherd repertoire. Drone-friendly, intensely lyrical.</p></article>
+        <article class="inst"><h3>Zurla & tapan</h3><p>Macedonian wedding pair: piercing double-reed shawm and heavy two-headed drum, historically a Romani specialty.</p></article>
+        <article class="inst"><h3>Diatonic accordion</h3><p>The frajtonarica — the engine of Slovenian narodno-zabavna and Lojze Slak’s entire ensemble.</p></article>
+        <article class="inst"><h3>Truba</h3><p>The brass trumpet at the heart of western Serbian wedding bands and the Guča festival, descended from 19th-century military bands.</p></article>
+        <article class="inst"><h3>Lirica</h3><p>Three-string bowed instrument of coastal Croatia and the Bay of Kotor. Drives the older Adriatic dance music.</p></article>
+      </div>
+    </section>
+
+  </main>
+
+  <footer>
+    <svg class="weave weave-foot" aria-hidden="true" viewBox="0 0 1200 24" preserveAspectRatio="none"><use href="#weavePat"/><rect width="1200" height="24" fill="url(#weavePat)"/></svg>
+    <div class="foot-inner">
+      <div>
+        <p class="foot-mark">Narodna</p>
+        <p class="foot-tag">A field guide · SFRJ 1945–1991</p>
+      </div>
+      <p class="colophon">
+        Set in <em>Fraunces</em>, <em>Inter</em>, and <em>JetBrains Mono</em>.
+        Sources: Wikipedia (Music of Yugoslavia, per-republic articles), UNESCO
+        ICH list, Spirit of Bosnia, Slovenia.si, BalkanInsight, Smithsonian
+        Folkways.
+      </p>
+    </div>
+  </footer>
+
+  <script type="module" src="./script.js"></script>
+</body>
+</html>
